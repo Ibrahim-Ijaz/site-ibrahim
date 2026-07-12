@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Ibrahim's Coffee Corner</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<script>
+		window.onload = function () {
+			alert("☕ Welcome to Ibrahim! Koffee! Enjoy exploring Japanese coffee culture.");
+		};
+
+		function favoriteCoffee() {
+
+			let coffee = prompt("What's your favorite coffee?");
+
+			if (coffee === null || coffee.trim() === "") {
+
+				alert("Please enter your favorite coffee.");
+
+			} else {
+
+				alert("Great choice! " + coffee + " is one of our favorites too! ☕");
+
+			}
+
+		}
+	</script>
+</head>
+
+<body>
+	<div id="page">
+		<div>
+			<div id="header">
+				<a href="index.html"><img src="images/logo.png" alt="Image"></a>
+				<ul>
+					<li class="current">
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="menu.html">Menu</a>
+					</li>
+					<li>
+						<a href="locations.html">Locations</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+					<li>
+						<a href="about.html">About Us</a>
+					</li>
+				</ul>
+			</div>
+			<div id="body">
+				<div id="figure">
+					<img src="images/headline-home.jpg" alt="Image">
+					<span id="home">Discover the world's finest coffee from Japan and beyond. <a href="index.html">Find
+							out why.</a></span>
+				</div>
+				<div id="featured">
+					<span class="whatshot"><a href="menu.html">Find out more</a></span>
+					<div>
+						<a href="menu.html"><img src="images/macha.jpg" alt="Image"></a>
+						<a href="menu.html"><img src="images/capachino.jpg" alt="Image"></a>
+						<a href="menu.html"><img src="images/Espresso.jpg" alt="Image"></a>
+					</div>
+				</div>
+				<div class="coffee-box">
+					<h2>☕ Coffee Quiz</h2>
+					<p>Tell us your favorite coffee!</p>
+
+					<button onclick="favoriteCoffee()">
+						What's Your Favorite Coffee?
+					</button>
+				</div>
+				<div class="section">
+					<ul>
+						<li>
+							<a href="blog.html"><img src="images/coffee-ingredients.jpg" alt="Image"></a>
+							<h2><a href="blog.html">Why Japanese Coffee Culture is Unique</a></h2>
+							<p>
+								Coffee shops in Japan focus on quality, quiet atmosphere, and carefully brewed drinks.
+							</p>
+							<a href="blog.html" class="readmore">Read More</a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/black-coffee.jpg" alt="Image"></a>
+							<h2><a href="blog.html">Best Coffee Beans</a></h2>
+							<p>
+								Arabica beans are popular for their smooth and slightly sweet flavor, while Robusta
+								beans have a stronger taste and more caffeine. Choosing quality beans is the first step
+								to making great coffee.
+							</p>
+							<a href="blog.html" class="readmore">Read More</a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/chocolate.jpg" alt="Image"></a>
+							<h2><a href="blog.html">Popular Coffee Desserts</a></h2>
+							<p>
+								Coffee pairs perfectly with desserts like tiramisu, coffee jelly, chocolate cake, and
+								butter cookies. These sweet treats make every coffee break more enjoyable.
+							</p>
+							<a href="blog.html" class="readmore">Read More</a>
+						</li>
+					</ul>
+					<div>
+						<ul>
+							<li>
+								<h3><a href="blog.html">Top 5 Cafés to Visit in Tokyo</a></h3>
+								<span>July 2026</span>
+								<p>
+									Tokyo offers many unique cafés, from quiet traditional coffee houses to modern
+									specialty coffee shops. Each one has its own atmosphere and brewing style.
+								</p>
+								<a href="blog.html" class="readmore">Read more</a>
+							</li>
+							<li>
+								<h3><a href="blog.html">How to Brew Better Coffee at Home</a></h3>
+								<!-- <span>25 November 2011</span> -->
+								<p>
+									Fresh ingredients and careful brewing make every cup taste better.
+								</p>
+								<a href="blog.html" class="readmore">Read more</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div id="footer">
+				<div>
+					<a href="index.html"><img src="images/logo2.png" alt="Image"></a>
+					<p class="footnote">
+						&copy; Yay&#33;Koffee 2011.<br>All Rights Reserved.
+					</p>
+				</div>
+				<div class="section">
+					<ul>
+						<li class="current">
+							<a href="index.html">Home</a>
+						</li>
+						<li>
+							<a href="menu.html">Menu</a>
+						</li>
+						<li>
+							<a href="locations.html">Locations</a>
+						</li>
+						<li>
+							<a href="blog.html">Blog</a>
+						</li>
+						<li>
+							<a href="about.html">About Us</a>
+						</li>
+					</ul>
+					<!-- <div id="connect">
+						<a href="http://freewebsitetemplates.com/go/facebook/" target="_blank"
+							id="facebook">Facebook</a>
+						<a href="http://freewebsitetemplates.com/go/twitter/" target="_blank" id="twitter">Twitter</a>
+						<a href="http://freewebsitetemplates.com/go/googleplus/" target="_blank"
+							id="googleplus">Google+</a>
+						<a href="index.html" id="rss">RSS</a>
+					</div> -->
+					<p>
+						25314019 Ibrahim Ijaz
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>
